@@ -1,0 +1,3 @@
+[submodule "physical_ai_av"]
+	path = physical_ai_av
+	url = https://github.com/NVlabs/physical_ai_av.git
